@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560">
+  <defs>
+    <mask id="eyes" maskUnits="userSpaceOnUse">
+      <rect width="1000" height="560" fill="#fff"/>
+      <path fill="#000" d="M716 236 Q748 262 784 240 Q780 252 750 260 Q726 258 716 236 Z"/>
+      <path fill="#000" d="M818 240 Q854 262 886 236 Q876 258 852 260 Q822 252 818 240 Z"/>
+    </mask>
+  </defs>
+  <g fill="#111" stroke="#111" stroke-linecap="round" stroke-linejoin="round" mask="url(#eyes)">
+    <!-- Schwanz, wehend -->
+    <path stroke="none" d="M290 250 C230 215 175 205 130 225 C95 240 70 240 48 222
+      C35 212 22 222 28 236 C45 275 95 290 140 272 C185 255 225 262 275 300 Z"/>
+    <!-- Körper -->
+    <path stroke="none" d="M262 292 C250 228 330 192 430 196 C530 200 630 206 750 212 L762 318
+      C670 350 580 342 500 330 C400 330 275 350 262 292 Z"/>
+    <!-- Beine, locker hängend -->
+    <path fill="none" stroke-width="34" d="M668 318 C666 350 656 372 640 392"/>
+    <path fill="none" stroke-width="34" d="M728 318 C728 352 720 376 706 396"/>
+    <path fill="none" stroke-width="36" d="M318 318 C308 350 292 370 272 384"/>
+    <path fill="none" stroke-width="36" d="M392 326 C384 356 370 376 352 390"/>
+    <!-- Kopf -->
+    <ellipse stroke="none" cx="800" cy="250" rx="106" ry="90"/>
+    <path stroke-width="16" d="M716 210 L722 112 L790 168 Z"/>
+    <path stroke-width="16" d="M812 168 L880 112 L886 210 Z"/>
+  </g>
+</svg>
